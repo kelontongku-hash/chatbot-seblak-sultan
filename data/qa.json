@@ -1,0 +1,5 @@
+{
+  "description": "Dataset Q&A opsional (jalur cepat kata-kunci). ber-KOSONG: seluruh tanya-jawab percakapan kini hidup di rag/seblak-sultan.md sebagai satu-satunya sumber pengetahuan, supaya chatbot menjawab murni lewat RAG tanpa AI. Isi lama dipindahkan ke sana (v4.0). Sapaan tetap greetings.json; kalimat mesin pesanan tetap orders.json; harga tetap prices.json.",
+  "version": "5.0",
+  "intents": []
+}

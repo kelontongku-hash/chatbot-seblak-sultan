@@ -1,0 +1,11 @@
+{
+  "client": {
+    "timeout": "Maaf, permintaan timeout. Coba lagi nanti.",
+    "connection_failed": "Maaf, koneksi ke server gagal. Pastikan server berjalan di http://localhost:5000",
+    "request_error": "Maaf, terjadi kesalahan: {detail}",
+    "empty_reply": "Maaf, tidak ada jawaban dari server.",
+    "server_error_prefix": "Maaf: ",
+    "input_placeholder": "Mau pesan apa, Kak? Contoh: 2 Seblak Seafood",
+    "send_label": "Kirim"
+  }
+}

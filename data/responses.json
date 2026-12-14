@@ -1,0 +1,32 @@
+{
+  "fallback_no_docs": "Maaf, belum ada dokumen pengetahuan yang dimuat. Silakan unggah file di panel admin, atau aktifkan AI.",
+  "fallback_no_match": "Hmm, saya belum nemu info itu di data resto kak. Coba tanyakan dengan kata lain ya — misalnya soal menu, harga, toilet, musholla, playground, smoking area, tagihan, atau QRIS. 😊",
+  "refusal_no_context": "Wah maaf kak, info itu belum ada di data resmi Seblak Sultan 🙏 Saya bisanya bantu soal menu & harga, toilet, musholla, tempat bermain anak, ruang rokok, tagihan, dan QRIS. Ada yang bisa saya bantu dari itu?",
+  "refusal_variants": [
+    "Wah maaf kak, info itu belum ada di data resmi Seblak Sultan 🙏 Saya bisanya bantu soal menu & harga, toilet, musholla, tempat bermain anak, ruang rokok, tagihan, dan QRIS. Ada yang bisa saya bantu dari itu?",
+    "Hmm maaf ya kak, saya belum punya info itu di data resto 😅 Coba tanya soal menu, harga, fasilitas, tagihan, atau cara bayar QRIS aja — pasti saya bantu!",
+    "Aduh maaf kak, itu di luar data saya 🙏 Kalau soal seblak, minuman & kopi, toilet, musholla, playground, smoking area, tagihan, atau QRIS — tanya saya aja, siap bantu!"
+  ],
+  "answer_extra_prefix": "Tambahan: ",
+  "free_word": "Gratis",
+  "truncation_suffix": "...",
+  "errors": {
+    "need_login": "Perlu login",
+    "wrong_password": "Password salah",
+    "password_too_short": "Password minimal 6 karakter",
+    "no_file": "Tidak ada file",
+    "unsupported_ext": "Ekstensi tidak didukung: {ext}",
+    "invalid_filename": "Nama file tidak valid",
+    "file_not_found": "File tidak ditemukan"
+  },
+  "ai_errors": {
+    "base_url_missing": "Base URL belum diisi.",
+    "anthropic_key_missing": "API key Anthropic belum diisi.",
+    "unknown_provider": "Provider tidak dikenal: {provider}",
+    "connection_failed": "Gagal terhubung ke {url}: {detail}",
+    "timeout": "Waktu permintaan habis (timeout).",
+    "unexpected": "Kesalahan tak terduga: {detail}",
+    "empty_reply": "AI mengembalikan jawaban kosong.",
+    "http_error": "HTTP {status}: {body}"
+  }
+}

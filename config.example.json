@@ -1,0 +1,5 @@
+{
+  "_catatan": "Salin menjadi config.json — file asli dibuat otomatis saat python app.py pertama kali dijalankan, lengkap dengan secret_key dan hash password admin default (admin123, segera ubah di panel admin).",
+  "admin_password_hash": "",
+  "order_enabled": true
+}

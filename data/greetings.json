@@ -1,0 +1,178 @@
+{
+  "phrases": [
+    {
+      "match": "selamat pagi",
+      "reply": "Selamat pagi, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "selamat siang",
+      "reply": "Selamat siang, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "selamat sore",
+      "reply": "Selamat sore, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "selamat malam",
+      "reply": "Selamat malam, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "apa kabar",
+      "reply": "Kabar baik, Kak! Terima kasih sudah menyapa. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "assalamualaikum",
+      "reply": "Waalaikumsalam, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "assalamuallaikum",
+      "reply": "Waalaikumsalam, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "waalaikumsalam",
+      "reply": "Sama-sama, Kak. Ada lagi yang bisa saya bantu?"
+    },
+    {
+      "match": "terima kasih",
+      "reply": "Sama-sama, Kak! 😊 Kalau mau, saya bisa bantu menu, rekomendasi, fasilitas, atau pembayaran."
+    },
+    {
+      "match": "makasih",
+      "reply": "Sama-sama, Kak! 😊 Kalau masih ada yang perlu ditanyakan, kabari saja ya."
+    },
+    {
+      "match": "permisi",
+      "reply": "Halo, Kak! Silakan, ada yang bisa saya bantu?"
+    },
+    {
+      "match": "mau tanya",
+      "reply": "Silakan, Kak. Mau tanya menu, harga, fasilitas, atau pembayaran?"
+    },
+    {
+      "match": "ada admin",
+      "reply": "Halo, Kak! Saya siap bantu. Mau tanya menu, harga, fasilitas, atau pembayaran?"
+    },
+    {
+      "match": "halo admin",
+      "reply": "Halo, Kak! Ada yang bisa saya bantu? Menu, harga, fasilitas, atau pembayaran?"
+    },
+    {
+      "match": "halo min",
+      "reply": "Halo, Kak! Ada yang bisa saya bantu? Menu, harga, fasilitas, atau pembayaran?"
+    },
+    {
+      "match": "mau lihat menu",
+      "reply": "Siap, Kak! Mau lihat menu makanan, minuman, kopi, atau paket hemat?"
+    },
+    {
+      "match": "kamu siapa",
+      "reply": "Saya asisten Warung Seblak Sultan 😊 Bisa bantu catat pesanan, info menu, harga, fasilitas, dan cara bayar. Mau mulai dari mana, Kak?"
+    },
+    {
+      "match": "siapa kamu",
+      "reply": "Saya asisten Warung Seblak Sultan 😊 Bisa bantu catat pesanan, info menu, harga, fasilitas, dan cara bayar. Mau tanya apa, Kak?"
+    },
+    {
+      "match": "gak jadi",
+      "reply": "Siap, tidak apa-apa, Kak 😊 Kalau nanti mau pesan lagi, tinggal sebutkan nama menunya ya."
+    },
+    {
+      "match": "ga jadi",
+      "reply": "Siap, tidak apa-apa, Kak 😊 Kalau nanti mau pesan lagi, tinggal sebutkan nama menunya ya."
+    },
+    {
+      "match": "nggak jadi",
+      "reply": "Siap, tidak apa-apa, Kak 😊 Kalau nanti berubah pikiran, tinggal sebutkan lagi nama menunya ya."
+    },
+    {
+      "match": "tidak jadi",
+      "reply": "Siap, tidak apa-apa, Kak 😊 Kalau nanti mau pesan lagi, tinggal sebutkan nama menunya ya."
+    },
+    {
+      "match": "iya",
+      "reply": "Baik, Kak 😊 Ada yang bisa saya bantu — menu, harga, fasilitas, atau mau pesan?"
+    },
+    {
+      "match": "ya kak",
+      "reply": "Siap, Kak 😊 Ada yang bisa saya bantu — menu, harga, fasilitas, atau mau pesan?"
+    },
+    {
+      "match": "bisa apa",
+      "reply": "Saya bisa bantu catat pesanan, info menu seblak & minuman, harga, rekomendasi, fasilitas (toilet, musholla, area anak, WiFi), jam buka, dan cara bayar 😊 Tanya langsung saja, Kak."
+    }
+  ],
+  "words": [
+    {
+      "match": "halo",
+      "reply": "Halo juga, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "hallo",
+      "reply": "Halo juga, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "haloo",
+      "reply": "Halo juga, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "halooo",
+      "reply": "Halo juga, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "helo",
+      "reply": "Halo juga, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "hello",
+      "reply": "Hello, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "helloo",
+      "reply": "Hello, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "hai",
+      "reply": "Hai, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "haii",
+      "reply": "Hai, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "hi",
+      "reply": "Hi, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "assalamualaikum",
+      "reply": "Waalaikumsalam, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "assalamuallaikum",
+      "reply": "Waalaikumsalam, Kak! Selamat datang di Seblak Sultan. Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "p",
+      "reply": "Halo, Kak! Ada yang bisa saya bantu?"
+    },
+    {
+      "match": "test",
+      "reply": "Halo, Kak! Saya siap membantu. Mau tanya menu, harga, fasilitas, atau pembayaran?"
+    },
+    {
+      "match": "ok",
+      "reply": "Siap, Kak 😊 Kalau butuh info menu, harga, fasilitas, atau mau pesan, langsung tulis saja ya."
+    },
+    {
+      "match": "oke",
+      "reply": "Siap, Kak 😊 Kalau butuh info menu, harga, fasilitas, atau mau pesan, langsung tulis saja ya."
+    },
+    {
+      "match": "baik",
+      "reply": "Siap, Kak 😊 Kalau ada yang mau ditanyakan atau dipesan, langsung saja ya."
+    },
+    {
+      "match": "sip",
+      "reply": "Siap, Kak! 😊 Butuh info menu, harga, fasilitas, atau mau pesan?"
+    }
+  ]
+}

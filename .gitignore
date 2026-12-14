@@ -1,0 +1,17 @@
+# Rahasia lokal — JANGAN pernah di-commit (dibuat otomatis oleh aplikasi)
+config.json
+_removed-ai/
+
+# Data runtime: riwayat percakapan pelanggan
+data/chats/
+
+# Artefak Python & log
+__pycache__/
+*.pyc
+*.log
+server.log
+
+# Editor / workspace
+.zcode/
+*.tmp
+qa.json----|*.bak

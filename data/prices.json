@@ -1,0 +1,631 @@
+{
+  "description": "Daftar harga resmi Warung Seblak Sultan. SATU-SATUNYA sumber harga — qa.json & rag/*.md mengambil angka dari sini. Harga dalam Rupiah. Field 'alias' dipakai order_store.py untuk mengenali cara pelanggan menyebut menu; field 'kata_umum' memicu bot bertanya menu mana yang dimaksud.",
+  "currency": "IDR",
+  "updated": "2026-11-27",
+  "routing": [
+    {
+      "kategori": "seblak",
+      "kata": [
+        "seblak", "kuah", "klasik", "original", "jeletot", "tomyam", "tom yum",
+        "asam manis", "keju", "mozzarella", "mercon", "seafood", "udang", "cumi"
+      ]
+    },
+    {
+      "kategori": "topping",
+      "kata": [
+        "topping", "kerupuk", "mi kuning", "mi instan", "makaroni", "kwetiau",
+        "bakso", "sosis", "dumpling", "siomay", "batagor", "ceker", "telur",
+        "puyuh", "daging", "ayam", "crab", "stick", "sawi", "kol", "tauge",
+        "jamur", "enoki", "tiram", "prasmanan"
+      ]
+    },
+    {
+      "kategori": "camilan",
+      "kata": [
+        "camilan", "basreng", "kentang", "goreng", "ceker pedas", "ceker asam"
+      ]
+    },
+    {
+      "kategori": "paket",
+      "kata": ["paket", "hemat", "komplit", "sharing", "bundling", "combo"]
+    },
+    {
+      "kategori": "minuman",
+      "kata": [
+        "teh", "jeruk", "susu", "lemon", "tarik", "cincau", "kelapa", "campur",
+        "buah", "air mineral", "boba", "matcha", "cokelat", "chocolate",
+        "thai tea", "taro", "mojito", "jahe", "wedang", "uwuh", "dawet",
+        "cendol", "serai", "kopi", "minuman", "es", "gelas", "jug"
+      ]
+    }
+  ],
+  "routing_semua": [
+    "semua harga", "daftar harga", "harga semua", "semua menu", "list harga",
+    "harga lengkap", "menu lengkap", "semua", "daftar menu"
+  ],
+  "kata_umum": [
+    {
+      "kata": "seblak",
+      "pertanyaan": "Seblaknya mau kuah apa Kak?",
+      "pilihan": "Klasik Original Rp 15rb, Asam Manis Rp 16rb, Jeletot Rp 18rb, Tom Yum Rp 18rb, Keju Leleh Rp 20rb, Mercon Rp 20rb, atau Seafood Rp 25rb.",
+      "contoh": "Seblak Kuah Klasik 2 porsi"
+    },
+    {
+      "kata": "teh",
+      "pertanyaan": "Tehnya mau yang mana Kak?",
+      "pilihan": "Es Teh Manis Rp 5rb, Es Lemon Tea Rp 7rb, Es Teh Tarik Rp 8rb, Teh Hangat Rp 5rb, Teh Tawar Hangat Rp 3rb, atau Teh Serai Rp 6rb.",
+      "contoh": "Es Teh Manis 2 gelas"
+    },
+    {
+      "kata": "kopi",
+      "pertanyaan": "Kopinya mau yang mana Kak?",
+      "pilihan": "Es Kopi Susu Gula Aren Rp 12rb, Kopi Hitam Rp 5rb, Es Teh Tarik Rp 8rb, atau Es Matcha Latte Rp 12rb.",
+      "contoh": "Es Kopi Susu Gula Aren 2 gelas"
+    },
+    {
+      "kata": "susu",
+      "pertanyaan": "Susunya mau yang mana Kak?",
+      "pilihan": "Es Susu Rp 6rb, Susu Hangat Rp 5rb, Es Cokelat Rp 10rb, atau Es Boba Rp 12rb.",
+      "contoh": "Es Susu 1 gelas"
+    },
+    {
+      "kata": "es jeruk",
+      "pertanyaan": "Jeruknya mau es atau hangat Kak?",
+      "pilihan": "Es Jeruk Rp 6rb atau Jeruk Hangat Rp 5rb.",
+      "contoh": "Es Jeruk 1 gelas"
+    },
+    {
+      "kata": "boba",
+      "pertanyaan": "Bobanya mau yang mana Kak?",
+      "pilihan": "Es Boba / Bubble Tea Rp 12rb, Es Matcha Latte Rp 12rb, atau Es Taro Rp 10rb.",
+      "contoh": "Es Boba 1 gelas"
+    }
+  ],
+  "categories": [
+    {
+      "id": "seblak",
+      "name": "Menu Seblak",
+      "keywords": ["seblak", "kuah"],
+      "items": [
+        {
+          "name": "Seblak Kuah Klasik (Original)",
+          "price": 15000,
+          "unit": "porsi",
+          "desc": "pedas gurih, aroma kencur kuat",
+          "alias": [
+            "seblak kuah klasik", "seblak klasik", "seblak original",
+            "seblak kuah original", "kuah klasik", "klasik", "original",
+            "seblak biasa", "seblak asli"
+          ]
+        },
+        {
+          "name": "Seblak Kuah Jeletot",
+          "price": 18000,
+          "unit": "porsi",
+          "desc": "pedas ekstrem untuk pecinta tantangan",
+          "alias": ["jeletot", "seblak jeletot", "kuah jeletot"]
+        },
+        {
+          "name": "Seblak Kuah Asam Manis",
+          "price": 16000,
+          "unit": "porsi",
+          "desc": "segar, tidak terlalu pedas, cocok untuk anak",
+          "alias": ["asam manis", "seblak asam manis", "kuah asam manis"]
+        },
+        {
+          "name": "Seblak Kuah Tom Yum",
+          "price": 18000,
+          "unit": "porsi",
+          "desc": "gurih asam khas Asia Tenggara",
+          "alias": ["tom yum", "tomyum", "seblak tom yum", "kuah tom yum"]
+        },
+        {
+          "name": "Seblak Keju Leleh",
+          "price": 20000,
+          "unit": "porsi",
+          "desc": "ditambah mozzarella leleh",
+          "alias": ["keju", "seblak keju", "mozzarella", "keju leleh", "seblak mozzarella"]
+        },
+        {
+          "name": "Seblak Mercon",
+          "price": 20000,
+          "unit": "porsi",
+          "desc": "versi ekstra pedas",
+          "alias": ["mercon", "seblak mercon", "ekstra pedas", "pedas mercon"]
+        },
+        {
+          "name": "Seblak Seafood",
+          "price": 25000,
+          "unit": "porsi",
+          "desc": "udang, cumi, dan kerang",
+          "alias": [
+            "seafood", "seblak seafood", "udang", "cumi", "kerang", "seblak udang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "topping",
+      "name": "Topping & Pelengkap",
+      "keywords": ["topping", "pelengkap", "prasmanan"],
+      "items": [
+        {
+          "name": "Kerupuk Kanji",
+          "price": 3000,
+          "unit": "porsi",
+          "desc": "topping wajib",
+          "alias": ["kerupuk kanji", "kerupuk", "krupuk"]
+        },
+        {
+          "name": "Kerupuk Bawang",
+          "price": 3000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["kerupuk bawang", "krupuk bawang"]
+        },
+        {
+          "name": "Mi Kuning",
+          "price": 4000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["mi kuning", "mie kuning", "nasi kuning"]
+        },
+        {
+          "name": "Mi Instan",
+          "price": 4000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["mi instan", "mie instan", "indomie", "mi instan seduh"]
+        },
+        {
+          "name": "Makaroni",
+          "price": 4000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["makaroni", "macaroni"]
+        },
+        {
+          "name": "Kwetiau",
+          "price": 5000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["kwetiau", "kwetiaw", "kuetiau"]
+        },
+        {
+          "name": "Bakso Sapi",
+          "price": 6000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["bakso sapi", "bakso", "bakso daging sapi"]
+        },
+        {
+          "name": "Bakso Ikan",
+          "price": 6000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["bakso ikan"]
+        },
+        {
+          "name": "Sosis",
+          "price": 5000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["sosis", "sosis ayam", "sosis sapi"]
+        },
+        {
+          "name": "Dumpling",
+          "price": 7000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["dumpling", "pangsit", "mandu"]
+        },
+        {
+          "name": "Siomay",
+          "price": 6000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["siomay", "somay", "siomai"]
+        },
+        {
+          "name": "Batagor",
+          "price": 6000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["batagor", "baso tahu goreng"]
+        },
+        {
+          "name": "Ceker Ayam",
+          "price": 8000,
+          "unit": "porsi",
+          "desc": "direbus lunak — paling populer",
+          "alias": ["ceker", "ceker ayam", "ceker rebus", "ceker empuk"]
+        },
+        {
+          "name": "Telur Utuh",
+          "price": 3000,
+          "unit": "buah",
+          "desc": "",
+          "alias": ["telur", "telur utuh", "telur ayam"]
+        },
+        {
+          "name": "Telur Puyuh",
+          "price": 4000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["telur puyuh", "puyuh"]
+        },
+        {
+          "name": "Irisan Daging Sapi",
+          "price": 12000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["daging", "daging sapi", "irisan daging", "iris daging"]
+        },
+        {
+          "name": "Ayam",
+          "price": 8000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["ayam", "daging ayam", "suwir ayam", "ayam suwir"]
+        },
+        {
+          "name": "Udang",
+          "price": 10000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["udang", "udang segar"]
+        },
+        {
+          "name": "Cumi",
+          "price": 10000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["cumi", "cumi cumi"]
+        },
+        {
+          "name": "Crab Stick",
+          "price": 8000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["crab stick", "crabstick", "surimi", "crab"]
+        },
+        {
+          "name": "Sawi Hijau",
+          "price": 3000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["sawi", "sawi hijau", "sayur sawi"]
+        },
+        {
+          "name": "Kol",
+          "price": 3000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["kol", "kubis", "kobis"]
+        },
+        {
+          "name": "Tauge",
+          "price": 3000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["tauge", "taoge", "kecambah"]
+        },
+        {
+          "name": "Jamur Enoki",
+          "price": 5000,
+          "unit": "porsi",
+          "desc": "mudah menyerap rasa",
+          "alias": ["enoki", "jamur enoki"]
+        },
+        {
+          "name": "Jamur Tiram",
+          "price": 5000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["jamur tiram", "tiram"]
+        }
+      ]
+    },
+    {
+      "id": "camilan",
+      "name": "Camilan Pendamping",
+      "keywords": ["camilan", "pendamping", "snack"],
+      "items": [
+        {
+          "name": "Basreng Pedas",
+          "price": 12000,
+          "unit": "porsi",
+          "desc": "bakso goreng iris",
+          "alias": ["basreng", "basreng pedas", "bakso goreng iris"]
+        },
+        {
+          "name": "Kentang Goreng",
+          "price": 12000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["kentang goreng", "french fries", "kentang"]
+        },
+        {
+          "name": "Ceker Pedas",
+          "price": 12000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["ceker pedas", "ceker goreng", "ceker sambal"]
+        },
+        {
+          "name": "Ceker Asam Manis",
+          "price": 12000,
+          "unit": "porsi",
+          "desc": "",
+          "alias": ["ceker asam manis", "ceker asam"]
+        }
+      ]
+    },
+    {
+      "id": "paket",
+      "name": "Paket Hemat",
+      "keywords": ["paket", "hemat", "komplit", "sharing"],
+      "items": [
+        {
+          "name": "Paket Hemat (Seblak + Mi + Kerupuk)",
+          "price": 18000,
+          "unit": "paket",
+          "desc": "cocok pelajar",
+          "alias": ["paket hemat", "hemat", "paket seblak", "hemat seblak"]
+        },
+        {
+          "name": "Paket Favorit (Seblak + Siomay + Batagor + Kerupuk)",
+          "price": 22000,
+          "unit": "paket",
+          "desc": "kombinasi klasik",
+          "alias": ["paket favorit", "favorit", "paket siomay", "paket batagor"]
+        },
+        {
+          "name": "Paket Prasmanan 3 Topping",
+          "price": 12000,
+          "unit": "paket",
+          "desc": "pilih 3 topping",
+          "alias": ["prasmanan 3", "pilih 3 topping", "3 topping", "prasmanan 3 topping"]
+        },
+        {
+          "name": "Paket Prasmanan 4 Topping",
+          "price": 10000,
+          "unit": "paket",
+          "desc": "pilih 4 topping",
+          "alias": ["prasmanan 4", "pilih 4 topping", "4 topping", "prasmanan 4 topping"]
+        },
+        {
+          "name": "Paket Minuman Hemat (Seblak + Es Teh Manis)",
+          "price": 18000,
+          "unit": "paket",
+          "desc": "",
+          "alias": ["paket minuman hemat", "bundling hemat", "seblak es teh"]
+        },
+        {
+          "name": "Paket Minuman Komplit (Seblak + Es Jeruk / Es Lemon Tea)",
+          "price": 20000,
+          "unit": "paket",
+          "desc": "cocok makan siang",
+          "alias": ["paket komplit", "komplit", "paket minuman komplit"]
+        },
+        {
+          "name": "Paket Sharing (2 Seblak + 1 Jug Es Teh)",
+          "price": 35000,
+          "unit": "paket",
+          "desc": "untuk 2 orang",
+          "alias": ["paket sharing", "sharing", "paket 2 orang", "dua orang"]
+        },
+        {
+          "name": "Paket Boba (Seblak + Es Boba)",
+          "price": 25000,
+          "unit": "paket",
+          "desc": "target anak muda",
+          "alias": ["paket boba", "boba paket", "seblak boba"]
+        }
+      ]
+    },
+    {
+      "id": "minuman",
+      "name": "Minuman",
+      "keywords": ["minuman", "es", "jus", "wedang", "herbal", "minum"],
+      "items": [
+        {
+          "name": "Es Teh Manis",
+          "price": 5000,
+          "unit": "gelas",
+          "desc": "klasik, paling laris",
+          "alias": ["es teh manis", "teh manis", "teh", "es teh", "teh es"]
+        },
+        {
+          "name": "Teh Tawar Hangat",
+          "price": 3000,
+          "unit": "gelas",
+          "desc": "tanpa gula",
+          "alias": ["teh tawar", "teh tawar hangat", "teh tanpa gula"]
+        },
+        {
+          "name": "Es Jeruk",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "segar asam manis",
+          "alias": ["es jeruk", "jeruk", "es jeruk manis"]
+        },
+        {
+          "name": "Jeruk Hangat",
+          "price": 5000,
+          "unit": "gelas",
+          "desc": "",
+          "alias": ["jeruk hangat", "jeruk panas", "hangat jeruk"]
+        },
+        {
+          "name": "Es Susu",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "menetralkan pedas",
+          "alias": ["es susu", "susu", "susu dingin"]
+        },
+        {
+          "name": "Susu Hangat",
+          "price": 5000,
+          "unit": "gelas",
+          "desc": "untuk sore/malam",
+          "alias": ["susu hangat", "susu panas"]
+        },
+        {
+          "name": "Es Lemon Tea",
+          "price": 7000,
+          "unit": "gelas",
+          "desc": "teh + lemon",
+          "alias": ["es lemon tea", "lemon tea", "lemon"]
+        },
+        {
+          "name": "Es Teh Tarik",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "teh susu kocok",
+          "alias": ["es teh tarik", "teh tarik"]
+        },
+        {
+          "name": "Es Cincau",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "cincau + susu + gula aren",
+          "alias": ["es cincau", "cincau"]
+        },
+        {
+          "name": "Es Kelapa Muda",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "segar alami",
+          "alias": ["es kelapa", "es kelapa muda", "kelapa muda", "kelapa"]
+        },
+        {
+          "name": "Es Campur",
+          "price": 10000,
+          "unit": "gelas",
+          "desc": "buah + sirup + susu",
+          "alias": ["es campur", "campur"]
+        },
+        {
+          "name": "Es Buah",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "potongan buah + sirup",
+          "alias": ["es buah", "jus buah", "buah"]
+        },
+        {
+          "name": "Air Mineral",
+          "price": 3000,
+          "unit": "botol",
+          "desc": "wajib tersedia",
+          "alias": ["air mineral", "air putih", "aqua", "air", "mineral"]
+        },
+        {
+          "name": "Es Boba / Bubble Tea",
+          "price": 12000,
+          "unit": "gelas",
+          "desc": "boba + susu + teh",
+          "alias": ["boba", "bubble tea", "es boba", "bubble"]
+        },
+        {
+          "name": "Es Kopi Susu Gula Aren",
+          "price": 12000,
+          "unit": "gelas",
+          "desc": "kopi kekinian",
+          "alias": ["kopi susu", "kopi gula aren", "es kopi susu", "kopi susu gula aren", "kopi"]
+        },
+        {
+          "name": "Es Matcha Latte",
+          "price": 12000,
+          "unit": "gelas",
+          "desc": "matcha + susu",
+          "alias": ["matcha", "es matcha", "matcha latte"]
+        },
+        {
+          "name": "Es Cokelat",
+          "price": 10000,
+          "unit": "gelas",
+          "desc": "cokelat dingin + susu",
+          "alias": ["es cokelat", "coklat", "cokelat", "es coklat"]
+        },
+        {
+          "name": "Es Thai Tea",
+          "price": 10000,
+          "unit": "gelas",
+          "desc": "teh thailand + susu",
+          "alias": ["thai tea", "es thai tea", "teh thailand"]
+        },
+        {
+          "name": "Es Taro",
+          "price": 10000,
+          "unit": "gelas",
+          "desc": "taro + susu",
+          "alias": ["taro", "es taro"]
+        },
+        {
+          "name": "Mojito Mocktail",
+          "price": 12000,
+          "unit": "gelas",
+          "desc": "soda + mint + lemon, non-alkohol",
+          "alias": ["mojito", "mocktail", "mojito mocktail"]
+        },
+        {
+          "name": "Teh Hangat",
+          "price": 5000,
+          "unit": "gelas",
+          "desc": "teh tubruk",
+          "alias": ["teh hangat", "teh tubruk", "teh panas"]
+        },
+        {
+          "name": "Jahe Hangat",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "jahe + gula merah",
+          "alias": ["jahe hangat", "jahe", "wedang jahe hangat"]
+        },
+        {
+          "name": "Kopi Hitam",
+          "price": 5000,
+          "unit": "cangkir",
+          "desc": "kopi tubruk",
+          "alias": ["kopi hitam", "kopi tubruk", "kopi pahit"]
+        },
+        {
+          "name": "Es Cendol",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "cendol + santan + gula aren",
+          "alias": ["es cendol", "cendol"]
+        },
+        {
+          "name": "Wedang Jahe",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "jahe + gula merah + serai",
+          "alias": ["wedang jahe", "wedang"]
+        },
+        {
+          "name": "Wedang Uwuh",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "rempah tradisional",
+          "alias": ["wedang uwuh", "uwuh"]
+        },
+        {
+          "name": "Es Dawet",
+          "price": 8000,
+          "unit": "gelas",
+          "desc": "dawet + santan + gula",
+          "alias": ["es dawet", "dawet"]
+        },
+        {
+          "name": "Teh Serai",
+          "price": 6000,
+          "unit": "gelas",
+          "desc": "serai + madu",
+          "alias": ["teh serai", "serai"]
+        }
+      ]
+    }
+  ]
+}

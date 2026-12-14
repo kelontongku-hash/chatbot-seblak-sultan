@@ -1,0 +1,122 @@
+/* Pedas — charcoal hangat, aksen cabai merah-oranye, font tebal */
+body.theme-pedas, body[data-theme="pedas"] {
+  background: #1c1410;
+}
+
+body.theme-pedas .container,
+body[data-theme="pedas"] .container {
+  background: #241a14;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+body.theme-pedas .header,
+body[data-theme="pedas"] .header {
+  background: #1a120d;
+  border-bottom-color: #4a2f22;
+}
+
+body.theme-pedas .header h1,
+body[data-theme="pedas"] .header h1 {
+  color: #f7ede4;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+body.theme-pedas .brand-sub,
+body[data-theme="pedas"] .brand-sub {
+  color: rgba(247, 237, 228, 0.6);
+}
+
+body.theme-pedas .theme-switcher button,
+body[data-theme="pedas"] .theme-switcher button {
+  border-color: #5a3a2a;
+  color: #d8c3b4;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+body.theme-pedas .theme-switcher button.active,
+body[data-theme="pedas"] .theme-switcher button.active {
+  background: #e04a1f;
+  border-color: #e04a1f;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(224, 74, 31, 0.5);
+}
+
+body.theme-pedas .message.user,
+body[data-theme="pedas"] .message.user {
+  background: linear-gradient(135deg, #e04a1f 0%, #ef6a2f 100%);
+  color: #fff;
+  font-weight: 600;
+}
+
+body.theme-pedas .message.bot,
+body[data-theme="pedas"] .message.bot {
+  background: #33241b;
+  color: #efe3d8;
+  border: 1px solid #4a2f22;
+}
+
+body.theme-pedas .typing,
+body[data-theme="pedas"] .typing {
+  background: #33241b;
+  border: 1px solid #4a2f22;
+}
+
+body.theme-pedas .typing span,
+body[data-theme="pedas"] .typing span {
+  background: #ff7043;
+}
+
+body.theme-pedas .quick-reply-btn,
+body[data-theme="pedas"] .quick-reply-btn {
+  color: #ff8a5c;
+  border-color: #e04a1f;
+  font-weight: 700;
+}
+
+body.theme-pedas .quick-reply-btn:hover,
+body[data-theme="pedas"] .quick-reply-btn:hover,
+body.theme-pedas .quick-reply-btn:active,
+body[data-theme="pedas"] .quick-reply-btn:active {
+  background: #e04a1f;
+  border-color: #e04a1f;
+  color: #fff;
+}
+
+body.theme-pedas .input-bar,
+body[data-theme="pedas"] .input-bar {
+  background: #1a120d;
+  border-top-color: #4a2f22;
+}
+
+body.theme-pedas .input-bar input,
+body[data-theme="pedas"] .input-bar input {
+  background: #2b1f17;
+  border-color: #5a3a2a;
+  color: #fff;
+  font-weight: 500;
+}
+
+body.theme-pedas .input-bar input::placeholder,
+body[data-theme="pedas"] .input-bar input::placeholder {
+  color: #9b8577;
+}
+
+body.theme-pedas .input-bar input:focus,
+body[data-theme="pedas"] .input-bar input:focus {
+  border-color: #e04a1f;
+  box-shadow: 0 0 0 3px rgba(224, 74, 31, 0.15);
+}
+
+body.theme-pedas .input-bar button,
+body[data-theme="pedas"] .input-bar button {
+  background: #e04a1f;
+  font-weight: 700;
+}
+
+body.theme-pedas .input-bar button:hover,
+body[data-theme="pedas"] .input-bar button:hover {
+  background: #ff7043;
+}

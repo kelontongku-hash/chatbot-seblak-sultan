@@ -1,0 +1,12 @@
+{
+  "chunk_size": 500,
+  "top_k": 4,
+  "min_score": 0.75,
+  "qa_phrase_weight": 4,
+  "qa_word_weight": 1,
+  "greeting_max_words": 4,
+  "order_session_cookie": "chat_id",
+  "session_idle_minutes": 20,
+  "answer_max_chars": 2500,
+  "answer_extra_max_chars": 600
+}

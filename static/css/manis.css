@@ -1,0 +1,143 @@
+/* Manis — krem sepia hangat, aksen burgundy & emas (kopi susu gula aren) */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Lora:wght@400;500;600&display=swap');
+
+body.theme-manis, body[data-theme="manis"] {
+  background: #f5f1e8;
+}
+
+body.theme-manis .container,
+body[data-theme="manis"] .container {
+  background: #faf6ed;
+  box-shadow: 0 4px 20px rgba(139, 69, 69, 0.15);
+  font-family: 'Lora', serif;
+}
+
+body.theme-manis .header,
+body[data-theme="manis"] .header {
+  background: #f5f1e8;
+  border-bottom: 1px solid #d4c5b0;
+}
+
+body.theme-manis .header h1,
+body[data-theme="manis"] .header h1 {
+  color: #4a2c2a;
+  font-family: 'Crimson Text', serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+body.theme-manis .brand-sub,
+body[data-theme="manis"] .brand-sub {
+  color: rgba(74, 44, 42, 0.65);
+}
+
+body.theme-manis .theme-switcher button,
+body[data-theme="manis"] .theme-switcher button {
+  border: 1px solid #c9b89f;
+  color: #6b4f4f;
+  font-family: 'Lora', serif;
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 6px 16px;
+}
+
+body.theme-manis .theme-switcher button.active,
+body[data-theme="manis"] .theme-switcher button.active {
+  background: #8b4545;
+  border-color: #8b4545;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(139, 69, 69, 0.3);
+}
+
+body.theme-manis .message,
+body[data-theme="manis"] .message {
+  border-radius: 24px;
+  font-family: 'Lora', serif;
+}
+
+body.theme-manis .message.user,
+body[data-theme="manis"] .message.user {
+  background: linear-gradient(135deg, #8b4545 0%, #a05a5a 100%);
+  color: #fff;
+  border-bottom-right-radius: 8px;
+}
+
+body.theme-manis .message.bot,
+body[data-theme="manis"] .message.bot {
+  background: #ede5d5;
+  color: #3e2723;
+  border: 1px solid #d4c5b0;
+  border-bottom-left-radius: 8px;
+}
+
+body.theme-manis .typing,
+body[data-theme="manis"] .typing {
+  background: #ede5d5;
+  border: 1px solid #d4c5b0;
+  border-radius: 24px;
+  border-bottom-left-radius: 8px;
+}
+
+body.theme-manis .typing span,
+body[data-theme="manis"] .typing span {
+  background: #c89b3c;
+}
+
+body.theme-manis .quick-reply-btn,
+body[data-theme="manis"] .quick-reply-btn {
+  color: #800020;
+  border: 1px solid #c89b3c;
+  border-radius: 18px;
+  background: #f5f1e8;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body.theme-manis .quick-reply-btn:hover,
+body[data-theme="manis"] .quick-reply-btn:hover,
+body.theme-manis .quick-reply-btn:active,
+body[data-theme="manis"] .quick-reply-btn:active {
+  background: #800020;
+  border-color: #800020;
+  color: #f5f1e8;
+}
+
+body.theme-manis .input-bar,
+body[data-theme="manis"] .input-bar {
+  background: #f5f1e8;
+  border-top: 1px solid #d4c5b0;
+}
+
+body.theme-manis .input-bar input,
+body[data-theme="manis"] .input-bar input {
+  background: #fff;
+  border: 1px solid #c9b89f;
+  color: #3e2723;
+  font-family: 'Lora', serif;
+  border-radius: 24px;
+}
+
+body.theme-manis .input-bar input::placeholder,
+body[data-theme="manis"] .input-bar input::placeholder {
+  color: #a89880;
+}
+
+body.theme-manis .input-bar input:focus,
+body[data-theme="manis"] .input-bar input:focus {
+  border-color: #8b4545;
+  box-shadow: 0 0 0 3px rgba(139, 69, 69, 0.1);
+}
+
+body.theme-manis .input-bar button,
+body[data-theme="manis"] .input-bar button {
+  background: #8b4545;
+  font-family: 'Lora', serif;
+  font-weight: 600;
+  border-radius: 24px;
+}
+
+body.theme-manis .input-bar button:hover,
+body[data-theme="manis"] .input-bar button:hover {
+  background: #a05a5a;
+  box-shadow: 0 2px 10px rgba(139, 69, 69, 0.3);
+}

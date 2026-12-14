@@ -1,0 +1,127 @@
+/* Segar — hijau pekat, aksen mint & lime (minuman dingin) */
+body.theme-segar, body[data-theme="segar"] {
+  background: #0b1512;
+}
+
+body.theme-segar .container,
+body[data-theme="segar"] .container {
+  background: #10201b;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.8);
+}
+
+body.theme-segar .header,
+body[data-theme="segar"] .header {
+  background: #0e1b17;
+  border-bottom: 2px solid #2e4b40;
+}
+
+body.theme-segar .header h1,
+body[data-theme="segar"] .header h1 {
+  color: #e8f5ee;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+body.theme-segar .brand-sub,
+body[data-theme="segar"] .brand-sub {
+  color: rgba(232, 245, 238, 0.55);
+}
+
+body.theme-segar .theme-switcher button,
+body[data-theme="segar"] .theme-switcher button {
+  border: 1px solid #35594c;
+  color: #b9d8cb;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 20px;
+}
+
+body.theme-segar .theme-switcher button.active,
+body[data-theme="segar"] .theme-switcher button.active {
+  background: #2e7d5b;
+  border-color: #7fd4a8;
+  color: #fff;
+  box-shadow: 0 0 12px rgba(46, 125, 91, 0.5);
+}
+
+body.theme-segar .message.user,
+body[data-theme="segar"] .message.user {
+  background: linear-gradient(135deg, #2e7d5b 0%, #3a9670 100%);
+  color: #fff;
+  font-weight: 600;
+  border: 1px solid #2e4b40;
+}
+
+body.theme-segar .message.bot,
+body[data-theme="segar"] .message.bot {
+  background: #16281f;
+  color: #dcebe2;
+  border: 1px solid #2c4a3e;
+}
+
+body.theme-segar .typing,
+body[data-theme="segar"] .typing {
+  background: #16281f;
+  border: 1px solid #2c4a3e;
+}
+
+body.theme-segar .typing span,
+body[data-theme="segar"] .typing span {
+  background: #7fd4a8;
+}
+
+body.theme-segar .quick-reply-btn,
+body[data-theme="segar"] .quick-reply-btn {
+  color: #7fd4a8;
+  border: 1px solid #2e7d5b;
+  border-radius: 18px;
+  font-weight: 600;
+}
+
+body.theme-segar .quick-reply-btn:hover,
+body[data-theme="segar"] .quick-reply-btn:hover,
+body.theme-segar .quick-reply-btn:active,
+body[data-theme="segar"] .quick-reply-btn:active {
+  background: #2e7d5b;
+  border-color: #7fd4a8;
+  color: #fff;
+}
+
+body.theme-segar .input-bar,
+body[data-theme="segar"] .input-bar {
+  background: #0e1b17;
+  border-top: 2px solid #2e4b40;
+}
+
+body.theme-segar .input-bar input,
+body[data-theme="segar"] .input-bar input {
+  background: #12241d;
+  border: 1px solid #35594c;
+  color: #fff;
+  font-weight: 500;
+  border-radius: 24px;
+}
+
+body.theme-segar .input-bar input::placeholder,
+body[data-theme="segar"] .input-bar input::placeholder {
+  color: #6f8f82;
+}
+
+body.theme-segar .input-bar input:focus,
+body[data-theme="segar"] .input-bar input:focus {
+  border-color: #7fd4a8;
+  box-shadow: 0 0 10px rgba(127, 212, 168, 0.25);
+}
+
+body.theme-segar .input-bar button,
+body[data-theme="segar"] .input-bar button {
+  background: #2e7d5b;
+  font-weight: 700;
+  border-radius: 24px;
+}
+
+body.theme-segar .input-bar button:hover,
+body[data-theme="segar"] .input-bar button:hover {
+  background: #3a9670;
+  box-shadow: 0 0 15px rgba(127, 212, 168, 0.35);
+}

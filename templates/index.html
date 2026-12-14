@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seblak Sultan — Chatbot</title>
+<link rel="stylesheet" href="/static/css/base.css">
+<link id="theme-style" rel="stylesheet" href="/static/css/pedas.css">
+</head>
+<body class="theme-pedas">
+<div class="container">
+  <header class="header">
+    <div class="brand">
+      <h1><span class="brand-logo">🌶️</span> Seblak Sultan</h1>
+      <p class="brand-sub">Resto Keluarga Halal · Buka 10.00–22.00</p>
+    </div>
+    <nav class="theme-switcher">
+      <button data-theme="manis" aria-label="Tema Manis">Manis</button>
+      <button data-theme="pedas" class="active" aria-label="Tema Pedas">Pedas</button>
+      <button data-theme="segar" aria-label="Tema Segar">Segar</button>
+      <button id="new-chat-btn" class="new-chat-btn" title="Mulai sesi chat baru (riwayat & keranjang dihapus)">Chat Baru</button>
+    </nav>
+  </header>
+  <main id="chat-area"></main>
+  <div id="quick-replies" class="quick-replies"></div>
+  <footer class="input-bar">
+    <form id="chat-form">
+      <input type="text" id="message-input" placeholder="" autocomplete="off">
+      <button type="submit" aria-label="Kirim">&#9654;</button>
+    </form>
+  </footer>
+</div>
+<script src="/api/ui-text"></script>
+<script src="/static/js/chat.js"></script>
+</body>
+</html>
